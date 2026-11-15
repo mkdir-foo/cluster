@@ -20,6 +20,7 @@
         }
     },
     "features": {
+        "ghcr.io/faangbait/dnf-features/claude:1": {},
         "ghcr.io/faangbait/dnf-features/kubectl-helm-minikube:1": {
             "version": "1.36.3",
             "minikube": "none"

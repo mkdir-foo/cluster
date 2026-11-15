@@ -1,5 +1,10 @@
 {
   "features": {
+    "ghcr.io/faangbait/dnf-features/claude:1": {
+      "version": "1.0.0",
+      "resolved": "ghcr.io/faangbait/dnf-features/claude@sha256:bf3cd7e8c8d749ffd437ddaa7319b0ec765cf3ee72cf0fb0445e0fa512fff605",
+      "integrity": "sha256:bf3cd7e8c8d749ffd437ddaa7319b0ec765cf3ee72cf0fb0445e0fa512fff605"
+    },
     "ghcr.io/faangbait/dnf-features/kubectl-helm-minikube:1": {
       "version": "1.1.0",
       "resolved": "ghcr.io/faangbait/dnf-features/kubectl-helm-minikube@sha256:56ae911e3ef525b44556d212bb489b70a719cabc280bb5726a97c68ad0822e21",
