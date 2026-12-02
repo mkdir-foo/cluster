@@ -890,7 +890,7 @@
                     args:
                       - -authtoken-file=/etc/github-receiver/token
                       - -org=mkdir-foo
-                      - -repo=cluster
+                      - -repo=gitops-flux
                     ports:
                       - name: alerts
                         containerPort: 9393
