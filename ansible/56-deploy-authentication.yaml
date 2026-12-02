@@ -221,7 +221,7 @@
             annotations:
               a8r.io/description: "Generates secrets once."
               a8r.io/owner: "@faangbait"
-              a8r.io/repository: "https://github.com/faangbait/cluster"
+              a8r.io/repository: "https://github.com/mkdir-foo/cluster"
           spec:
             template:
               spec:
@@ -264,7 +264,7 @@
             annotations:
               a8r.io/description: "Deploys Authelia into the Default namespace."
               a8r.io/owner: "@faangbait"
-              a8r.io/repository: "https://github.com/faangbait/cluster"
+              a8r.io/repository: "https://github.com/mkdir-foo/cluster"
           spec:
             replicas: 1
             strategy:
@@ -362,7 +362,7 @@
             annotations:
               a8r.io/description: "Creates the Authelia service in the default namespace."
               a8r.io/owner: "@faangbait"
-              a8r.io/repository: "https://github.com/faangbait/cluster"
+              a8r.io/repository: "https://github.com/mkdir-foo/cluster"
           spec:
             selector:
               app.kubernetes.io/name: authelia
@@ -388,7 +388,7 @@
             annotations:
               a8r.io/description: "Provides Traefik ingress for secure authentication."
               a8r.io/owner: "@faangbait"
-              a8r.io/repository: "https://github.com/faangbait/cluster"
+              a8r.io/repository: "https://github.com/mkdir-foo/cluster"
               external-dns.internal/target: 10.4.0.2
               external-dns.public/publish: "true"
           spec:

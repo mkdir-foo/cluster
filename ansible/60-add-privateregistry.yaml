@@ -57,7 +57,7 @@
             annotations:
               a8r.io/description: "Internal docker registry"
               a8r.io/owner: "@faangbait"
-              a8r.io/repository: "https://github.com/faangbait/cluster"
+              a8r.io/repository: "https://github.com/mkdir-foo/cluster"
           spec:
             replicas: 1
             selector:

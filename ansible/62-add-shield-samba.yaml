@@ -27,7 +27,7 @@
             annotations:
               a8r.io/description: "SMB share for the Shield to collect games/captures to"
               a8r.io/owner: "@faangbait"
-              a8r.io/repository: "https://github.com/faangbait/cluster"
+              a8r.io/repository: "https://github.com/mkdir-foo/cluster"
           spec:
             replicas: 1
             selector:

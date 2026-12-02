@@ -1,9 +1,9 @@
 {
   "features": {
     "ghcr.io/faangbait/dnf-features/claude:1": {
-      "version": "1.0.2",
-      "resolved": "ghcr.io/faangbait/dnf-features/claude@sha256:b3187b3a779087bba7cf3ec9f46639e792a52674523607221ffe78b901f974fb",
-      "integrity": "sha256:b3187b3a779087bba7cf3ec9f46639e792a52674523607221ffe78b901f974fb"
+      "version": "1.0.6",
+      "resolved": "ghcr.io/faangbait/dnf-features/claude@sha256:ad4e155d9dadd3c1c076b574ca9cecb2eb57222eb8cad7ff3391b39def2e2402",
+      "integrity": "sha256:ad4e155d9dadd3c1c076b574ca9cecb2eb57222eb8cad7ff3391b39def2e2402"
     },
     "ghcr.io/faangbait/dnf-features/kubectl-helm-minikube:1": {
       "version": "1.1.0",

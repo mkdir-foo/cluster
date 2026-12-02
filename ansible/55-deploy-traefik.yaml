@@ -233,7 +233,7 @@
             annotations:
               a8r.io/description: "Split-horizon ExternalDNS: UniFi (internal) and Route53 (public)."
               a8r.io/owner: "@faangbait"
-              a8r.io/repository: "https://github.com/faangbait/cluster"
+              a8r.io/repository: "https://github.com/mkdir-foo/cluster"
 
     - name: Look up the unifi-dns secret
       kubernetes.core.k8s_info:
