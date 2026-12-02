@@ -483,6 +483,14 @@
                       # Without this, every retry against a dead workstation
                       # spams the Alertmanager log.
                       max_alerts: 20
+                - name: 'nicker'
+                  webhook_configs:
+                    - url: https://api2.cursor.sh/automations/webhook/0feb6c68-590a-59be-beea-601cd5797861
+                      send_resolved: true
+                      http_config:
+                        authorization:
+                          type: Bearer
+                          credentials_file: /etc/alertmanager/secrets/nicker-webhook/token
               templates:
                 - '/etc/alertmanager/config/*.tmpl'
             ingress:
@@ -518,6 +526,8 @@
               # hard, not the chart's default soft. Soft is a preference the
               # scheduler may ignore, and both replicas landing on one node is
               # exactly the failure this is meant to prevent.
+              secrets:
+                - nicker-webhook
               podAntiAffinity: "hard"
               podAntiAffinityTopologyKey: kubernetes.io/hostname
               storage:
@@ -549,6 +559,10 @@
                 # dashboards keep working. Query fans out to the sidecar
                 # (live) and store gateway (history).
                 url: http://thanos-query.observability.svc.cluster.local:9090/
+            admin:
+              existingSecret: "kube-prometheus-stack-grafana"
+              userKey: admin-user
+              passwordKey: admin-password
 
           prometheus:
             thanosService:
