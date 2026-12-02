@@ -52,7 +52,7 @@
               domain: "cluster.local"
             sync:
               kind: GitRepository
-              url: "https://github.com/faangbait/gitops-flux.git"
+              url: "https://github.com/mkdir-foo/gitops-flux.git"
               ref: "refs/heads/main"
               path: "./"
               pullSecret: "git-token-auth"
