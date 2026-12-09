@@ -28,7 +28,7 @@
     },
     "postCreateCommand": {
         "install-pyinfra": "uv tool install pyinfra",
-        "configure-aws-sso": "aws configure set --profile power-developer region us-east-1 && aws configure set --profile power-developer output json && aws configure set --profile power-developer sso_session limitless-sso && aws configure set --profile power-developer sso_account_id 133652389253 && aws configure set --profile power-developer sso_role_name PowerDeveloper && aws configure set --sso-session limitless-sso sso_start_url https://d-9067ee3c43.awsapps.com/start/# && aws configure set --sso-session limitless-sso sso_region us-east-1 && aws configure set --sso-session limitless-sso sso_registration_scopes sso:account:access"
+        "configure-aws-sso": "echo W3Byb2ZpbGUgcG93ZXItZGV2ZWxvcGVyXQpzc29fc2Vzc2lvbiA9IGxpbWl0bGVzcy1zc28Kc3NvX2FjY291bnRfaWQgPSAxMzM2NTIzODkyNTMKc3NvX3JvbGVfbmFtZSA9IFBvd2VyRGV2ZWxvcGVyCnJlZ2lvbiA9IHVzLWVhc3QtMQpvdXRwdXQgPSBqc29uCgpbcHJvZmlsZSBzdXBlci1hZG1pbl0Kc3NvX3Nlc3Npb24gPSBsaW1pdGxlc3Mtc3NvCnNzb19hY2NvdW50X2lkID0gMTMzNjUyMzg5MjUzCnNzb19yb2xlX25hbWUgPSBTdXBlckFkbWluCnJlZ2lvbiA9IHVzLWVhc3QtMQpvdXRwdXQgPSBqc29uCgpbc3NvLXNlc3Npb24gbGltaXRsZXNzLXNzb10Kc3NvX3N0YXJ0X3VybCA9IGh0dHBzOi8vaWRlbnRpdHljZW50ZXIuYW1hem9uYXdzLmNvbS9zc29pbnMtNzIyMzA1M2ZjMDIwYzAwMwpzc29fcmVnaW9uID0gdXMtZWFzdC0xCg== | base64 -d | install -D -m 600 /dev/stdin ~/.aws/config"
     },
     "runArgs": [
         "--add-host=k8s-control-plane-lb:10.0.8.254",
